@@ -1,0 +1,30 @@
+.w-80 {
+  width: 80%;
+  margin: 2vw;
+}
+
+@media (min-width: 992px) {
+  .w-lg-auto {
+    width: auto;
+    margin: auto;
+  }
+}
+
+.soft-card-shadow {
+  box-shadow:
+    0 2px 8px rgba(0, 0, 0, 0.06),
+    0 8px 24px rgba(0, 0, 0, 0.04);
+}
+
+@media (hover: hover) {
+  .soft-card-shadow {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .soft-card-shadow:hover {
+    transform: translateY(-2px);
+    box-shadow:
+      0 4px 12px rgba(0, 0, 0, 0.08),
+      0 12px 32px rgba(0, 0, 0, 0.06);
+  }
+}

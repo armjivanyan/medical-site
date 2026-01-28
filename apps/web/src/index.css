@@ -1,0 +1,9 @@
+.w-80 {
+  width: 80%;
+}
+
+@media (min-width: 992px) {
+  .w-lg-auto {
+    width: auto;
+  }
+}
