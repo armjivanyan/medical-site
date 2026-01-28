@@ -1,9 +1,19 @@
 import { Link, Outlet } from "react-router-dom";
 import SiteBadge from "../shared/components/SiteBadge";
+import SiteHeader from "../shared/components/SiteHeader";
 
 export default function SiteALayout() {
+  const links = [
+    { label: "О Клинике", to: "/site-a/about" },
+    { label: "Блум Станислав Александрович", to: "/site-a/bloom" },
+    { label: "Новости", to: "/site-a/news" },
+    { label: "Протоколы и технологии", to: "/site-a/tech" },
+    { label: "Врачи", to: "/site-a/doctors" },
+    { label: "Цены", to: "/site-a/prices" },
+  ];
   return (
-    <div style={{ padding: 24 }}>
+    <div>
+      <SiteHeader siteKey="site-a" links={links} />
       {/* Site A header (unique layout) */}
       <header style={{ display: "flex", gap: 12, alignItems: "center" }}>
         <Link to="/">← Back</Link>
